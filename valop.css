@@ -1,0 +1,619 @@
+*
+{
+	box-sizing:border-box;
+}
+
+body
+{
+	margin:0;
+	background-color:#EFE9E3;
+}
+
+nav
+{
+	background-color:black;
+	height:90px;
+	width:100%;
+	display:flex;
+	position:fixed;
+	top:0px;
+	
+}
+
+.logo
+{
+	height:100%;
+	width:11%;
+	margin-top:%;
+	padding:2%;
+}
+
+.vlogo
+{
+	height:50%;
+	width:3.5%;
+	margin-top:1.5%;
+}
+
+.list
+{
+	color:white;
+	margin-top:2.8%;
+	font-size:15px;
+	font-weight:bold;
+	width:65%;
+	gap:4.5%;
+	display:flex;
+	margin-left:2%;
+	background-color:skyblu;
+}
+
+.srch
+{
+	font-size:25px; 
+	color:white;
+	margin-top:2%;
+	
+	background-color:#44444E;
+	height:40%;
+	padding:0.5%;
+	border-radius:10px;
+	
+}
+
+.glb
+{
+	font-size:20px;
+	color:white;
+	margin-top:2.8%;
+	margin-left:1.6%;
+}
+.btn {
+  background-image: linear-gradient(to right, #f85032 0%, #e73827 51%, #f85032 100%);
+}
+
+.btn {
+  margin: 25px;
+  width:10%;
+  padding: px;
+  text-align: center;
+  text-transform: uppercase;
+  transition: 0.5s;
+  background-size: 200% auto;
+  color: white;
+  box-shadow: 0 0 0px #eee;
+  border-radius: 15px;
+  display: block;
+  outline: none;
+  border: none;
+}
+
+.btn:hover {
+  background-position: right center;
+  color: #fff;
+  text-decoration: none;
+}
+
+.esp
+{
+	color:grey;
+}
+
+.bnr
+{
+	background-image: url("https://wallpapercave.com/wp/wp9378554.jpg") ;
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-color:skyblu;
+	height:100%;
+	width:100%;
+	background-position:fixed;
+	padding:9%;
+	
+}
+
+.intro
+{
+	height:297px;
+	width:80%;
+	background-color: rgba(247, 250, 244, 0);
+	color:White;
+	margin:auto;
+	text-align:center; 
+}
+
+.bhd
+{
+	font-size:50px;
+	
+}
+
+.imgvl
+{
+	background-color:;
+	margin-top:1%;
+}
+
+p
+{
+	color:white;
+	font-size:22px;
+	font-weight:bold;
+	font-family:;
+	margin-top:2%;
+}
+
+.plf
+{
+	padding:2%;
+	width:23%;
+	font-size:17px;
+	background-color:#E03F4F;
+	font-weight:bold;
+	color:white;
+	outline:2px solid white;
+	outline-offset:1.5px;
+}
+
+.info
+{
+	background-color:skyblu;
+	width:100%;
+	height:100%;
+	margin-top:%;
+	padding:3.5%;
+}
+
+.head
+{
+	display:flex;
+	padding:1%;
+}
+
+.tl
+{
+	width:50%;
+}
+
+.arw
+{
+	color:red;
+	font-size:20px;
+}
+
+.sec1
+{
+	width:100%;
+	height:100%;
+	background-color:re;
+	display:flex;
+	gap:5%;
+	margin-top:2%;
+	
+}
+
+.merch
+{
+	width:30%;
+	height:100%;
+	background-color:yello;
+}
+
+.duo
+{
+	width:100%;
+	height:100%;
+}
+
+.mh
+{
+	color:red; 
+	font-weight:bold;
+}
+
+.dte
+{
+	margin-top:2%;
+	font-size:18px;
+	
+}
+
+
+.ht
+{
+	font-weight:bold;
+	margin-top:3%;
+	font-size:22px;
+}
+
+.desp
+{
+	font-size:17px;
+	width:80%;
+	margin-top:3%;
+	color:grey;
+}
+
+.adv
+{
+	background-image: url("https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/9a50f42311490fed12ce30dd2f8df9614f9d354c-3440x1020.jpg");
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-color:skyblu;
+	height:100%;
+	width:100%;
+	background-position:fixed;
+	padding:9%;
+	margin-top:2%;
+}
+
+.ito2
+{
+	height:297px;
+	width:55%;
+	background-color: rgba(247, 250, 244, 0);
+	text-align:left; 
+}
+
+.hed
+{
+	font-size:60px;
+	font-weight:bold;
+	width:90%;
+}
+
+.dsp
+{
+	font-size:20px;
+	font-weight:bold;
+	margin-top:3%;
+	width:80%;
+}
+
+.wtn
+{
+	padding:3%;
+	width:23%;
+	font-size:17px;
+	background-color:#E03F4F;
+	font-weight:bold;
+	color:white;
+	border:none;
+	margin-top:5%;
+}
+
+.lrn
+{
+	width:100%;
+	height:100%; 
+	background-color:skyblu;
+	display:flex;
+	padding:4%;
+	gap:5%;
+}
+
+.bsic
+{
+	background-color:skyblu;
+	width:50%;
+}
+
+
+.hde
+{
+	font-size:75px;
+	width:50%;
+	font-weight:bold;
+	font-family:Impact;
+}
+
+.subt
+{
+	margin-top:2%;
+	font-weight:bold;
+}
+
+.dps
+{
+	width:90%;
+	
+	margin-top:3%;
+	font-size:20px;
+	
+}
+
+.lrnb
+{
+	padding:4%;
+	width:35%;
+	font-size:17px;
+	background-color:#E03F4F;
+	font-weight:bold;
+	color:white;
+	border:none;
+	margin-top:7%;
+}
+
+.vdi
+{
+	width:50%;
+	height:100%;
+	
+}
+
+.sht
+{
+
+	background-image:url("https://c.tenor.com/N5w5uAk-7AAAAAAC/shooting-valorant.gif");
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-color:skyblue;
+	height:100%;
+	width:100%;
+	background-position:fixed;
+	padding:9%;
+	margin-top:11%;
+}
+
+.vdio
+{
+	height:200px;
+	width:100%;
+	
+}
+
+.agt
+{
+	background-image: url("https://wallpaperaccess.com/full/3037959.png");
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-color:skyblu;
+	height:620px;
+	width:100%;
+	background-position:fixed;
+	padding:9%;
+	position:relative;
+	z-index:-1;
+
+}
+
+.ito3
+{
+	height:350px;
+	width:47%;
+	background-color: rgba(247, 250, 244, 0);
+	text-align:left; 
+	margin-left:;
+	color:white;
+	margin-top:5%;
+	position:absolute;
+	right:0px;
+	
+}
+
+.tlt
+{
+	font-size:60px;
+	font-weight:bold;
+	width:90%;
+}
+
+.dpes
+{
+	font-size:20px;
+	font-weight:bol;
+	margin-top:3%;
+	width:80%;
+}
+
+.val
+{
+	padding:3%;
+	width:30%;
+	font-size:17px;
+	background-color:#E03F4F;
+	font-weight:bold;
+	color:white;
+	border:none;
+	margin-top:5%;
+}
+
+.subtl
+{
+	margin-top:5%;
+	font-weight:bold;
+}
+
+.map
+{
+	width:100%;
+	height:100%; 
+	background-color:skyblu;
+	display:flex;
+	padding:5%;
+	gap:5%;
+}
+
+.vmp
+{
+	background-color:skyblu;
+	width:50%;
+	margin-top:5%;
+}
+
+
+.tilt
+{
+	font-size:75px;
+	width:100%;
+	font-weight:bold;
+	font-family:Impact;
+}
+
+.h1
+{
+	margin-top:3%;
+	font-weight:bold;
+	font-size:20px;
+}
+
+.dtle
+{
+	width:100%;
+	margin-top:3%;
+	font-size:20px;
+	
+}
+
+.vmpb
+{
+	padding:4%;
+	width:35%;
+	font-size:17px;
+	background-color:#E03F4F;
+	font-weight:bold;
+	color:white;
+	border:none;
+	margin-top:7%;
+}
+
+
+.vdi
+{
+	width:50%;
+	height:100%;
+	
+}
+
+.hs
+{
+
+	background-image:url("https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/65c45804e00ee97977b6eef06da370543968d161-1232x1232.png");
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-color:skyblu;
+	height:100%;
+	width:100%;
+	background-position:fixed;
+	padding:9%;
+	margin-top:-5%;
+}
+
+.hes
+{
+	height:350px;
+	width:100%;
+	
+}
+
+.ftr
+{
+	width:100%;
+	height:100%;
+	background-color:#1A1A19;
+	justify-content:center;
+	
+}
+
+.app
+{
+	text-align:center;
+	font-size:20px; 
+	background-color:#292929;
+	padding:2%;
+	width:100%;
+	height:100%;
+	color:white;
+	font-weight:bold;
+
+}
+
+.ftrs
+{
+	width:100%;
+	height:100px;
+	background-color:#1A1A19;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	gap:2%;
+}
+
+.twr
+{
+	color:white;
+	font-size:20px;
+	background-color:#44444E;
+	padding:0.5%;
+	border-radius:20px;
+	
+}
+
+.vlg
+{
+	height:20%;
+	width:11%;
+	margin-left:45%;
+	
+}
+
+.wrd
+{
+  margin-top:1%;
+  text-align:center;
+  display:flex;
+  width:55%;
+  justify-content:center;
+  margin-left:25%;
+}
+
+
+.cprt
+{
+	color:grey;
+	
+}
+
+.txt
+{
+	color:grey;
+}
+
+.cnt
+{
+	
+	width:100%;
+	height:100%;
+	text-align:center;
+	justify-content:center;
+	display:flex;
+	margin-top:2%;
+	margin-left:%;
+	gap:2%;
+	
+}
+
+.tt
+{
+	color:white;
+	font-weight:bold;
+	font-size:18px;
+}
+
+.dsl
+{
+	width:23%;
+	height:100%;
+	background-color:re;
+	margin-top:2%;
+	margin-left:38%;
+	padding:2%;
+	
+}
+
+.img
+{
+	display:flex;
+	gap:3%;
+}
+
